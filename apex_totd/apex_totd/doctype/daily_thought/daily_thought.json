@@ -1,0 +1,86 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:thought_date",
+ "creation": "2026-12-03 14:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "thought_date",
+  "enabled",
+  "column_break_ab12",
+  "author",
+  "section_break_cd34",
+  "thought"
+ ],
+ "fields": [
+  {
+   "fieldname": "thought_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Date",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "column_break_ab12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "author",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Author"
+  },
+  {
+   "fieldname": "section_break_cd34",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "Keep it short (under 220 characters) so it fits the popup.",
+   "fieldname": "thought",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Thought",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-03 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Apex TOTD",
+ "name": "Daily Thought",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "thought_date",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "thought",
+ "track_changes": 1
+}
