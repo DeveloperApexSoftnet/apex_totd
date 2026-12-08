@@ -9,7 +9,8 @@
  "field_order": [
   "category_name",
   "is_active",
-  "description"
+  "description",
+  "detail"
  ],
  "fields": [
   {
@@ -31,13 +32,18 @@
    "fieldname": "description",
    "fieldtype": "Small Text",
    "label": "Description"
+  },
+  {
+   "fieldname": "detail",
+   "fieldtype": "Small Text",
+   "label": "Detail"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-08 16:16:52.155763",
+ "modified": "2026-12-08 18:24:32.974527",
  "modified_by": "Administrator",
  "module": "Apex TOTD",
  "name": "Category",
