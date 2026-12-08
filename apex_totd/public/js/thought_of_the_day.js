@@ -15,7 +15,8 @@
     wordsPerMinute: 200,    // reading speed used to compute display time
     // Apex Softnet wordmark (top-left), drawn in CSS to match the company logo
     brand: { first: "ape", x: "x", second: "softnet", tagline: "Backbone of your business" },
-    logoUrl: "",            // optional: e.g. "/files/apex-logo-white.png" – replaces the CSS wordmark
+    logoUrl: "", // optional: e.g. "/files/apex-logo-white.png" – replaces the CSS wordmark
+    //Entry testing commit
     fontUrl: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Nunito:wght@800&family=Poppins:wght@400;500;600&display=swap"
   };
 
