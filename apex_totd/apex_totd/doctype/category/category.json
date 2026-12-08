@@ -11,7 +11,8 @@
   "is_active",
   "description",
   "detail",
-  "remarks"
+  "remarks",
+  "desc"
  ],
  "fields": [
   {
@@ -43,13 +44,18 @@
    "fieldname": "remarks",
    "fieldtype": "Small Text",
    "label": "Remarks"
+  },
+  {
+   "fieldname": "desc",
+   "fieldtype": "Small Text",
+   "label": "Desc"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-08 19:14:12.907688",
+ "modified": "2026-12-08 19:41:26.125961",
  "modified_by": "Administrator",
  "module": "Apex TOTD",
  "name": "Category",
