@@ -10,3 +10,13 @@ app_include_js = "/assets/apex_totd/js/thought_of_the_day.js"
 
 # Remember that the user has just logged in, so the popup shows only then
 on_session_creation = "apex_totd.api.mark_login"
+
+fixtures = [
+    {"dt": "Role", "filters": [["name", "like", "Apex%"]]},
+    {"dt": "Custom DocPerm", "filters": [["role", "like", "Apex%"]]},
+    {"dt": "Workflow State"},
+    {"dt": "Workflow Action Master"},
+    {"dt": "Workflow", "filters": [["name", "like", "Apex%"]]},
+    {"dt": "Client Script", "filters": [["module", "like", "Apex%"]]},
+	{"dt": "Server Script", "filters": [["module", "like", "Apex%"]]},
+]
