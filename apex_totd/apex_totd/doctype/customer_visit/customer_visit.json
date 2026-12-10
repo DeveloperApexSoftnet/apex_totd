@@ -7,9 +7,10 @@
  "engine": "InnoDB",
  "field_order": [
   "name1",
+  "is_inactive",
+  "column_break_aakt",
   "from_date",
-  "to_date",
-  "is_inactive"
+  "to_date"
  ],
  "fields": [
   {
@@ -36,13 +37,17 @@
    "fieldname": "is_inactive",
    "fieldtype": "Check",
    "label": "Is Inactive"
+  },
+  {
+   "fieldname": "column_break_aakt",
+   "fieldtype": "Column Break"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-10 20:00:15.155142",
+ "modified": "2026-12-10 20:03:36.745909",
  "modified_by": "Administrator",
  "module": "Apex TOTD",
  "name": "Customer Visit",
