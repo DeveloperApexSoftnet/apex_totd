@@ -1,0 +1,366 @@
+Date,Thought,Author,Enabled
+2027-01-01,"When the team has to act with limited information, consider who will bear the cost if the decision goes wrong.",,1
+2027-01-02,"When an urgent request arrives halfway through a planned task, make the remaining work visible before making another promise.",,1
+2027-01-03,"When a teammate raises a concern late in a discussion, make it easy for someone to raise a concern privately.",,1
+2027-01-04,"When a project ends successfully, make a small change and observe what follows.",,1
+2027-01-05,"When a colleague takes over work you started, check the detail most likely to change the outcome.",,1
+2027-01-06,"When a colleague asks for sensitive information, tell the people affected while they still have choices.",,1
+2027-01-07,"When a commitment has outlived the need that justified it, put a clear limit on the scope of the commitment.",,1
+2027-01-08,"When a standard answer fails to resolve a recurring question, remove one unnecessary step from the person's path.",,1
+2027-01-09,"When a difficult conversation has been delayed, set expectations the team can act on immediately.",,1
+2027-01-10,"When a discussion circles around the same point, spell out who needs to act and by when.",,1
+2027-01-11,"When the preferred option feels obvious, identify the evidence that would resolve the disagreement.",,1
+2027-01-12,"When progress is hard to see from outside the team, choose a checkpoint that can reveal problems early.",,1
+2027-01-13,"When responsibility changes midway through a project, give people time to review context before asking for a judgment.",,1
+2027-01-14,"When an early draft receives detailed feedback, give the next attempt an explicit criterion for success.",,1
+2027-01-15,"When a small detail can change the meaning of a report, choose an example that exercises the least familiar part.",,1
+2027-01-16,"When you discover an issue in work already delivered, be specific about what you are committing to deliver.",,1
+2027-01-17,"When a process consumes time without a clear benefit, ask which delay would have the greatest practical cost.",,1
+2027-01-18,"When feedback arrives through a channel the team rarely checks, start by confirming the outcome the person needs.",,1
+2027-01-19,"When the group depends on one person's expertise, recognize the specific contribution that helped the team progress.",,1
+2027-01-20,"When an email thread becomes hard to follow, give one concrete example of an acceptable result.",,1
+2027-01-21,"When good news arrives without supporting details, distinguish a reversible choice from a lasting commitment.",,1
+2027-01-22,"When the team has more commitments than capacity, clarify what done means to the people depending on the result.",,1
+2027-01-23,"When the group needs to share credit for a result, listen for the constraint behind the other person's position.",,1
+2027-01-24,"When a team sees the same problem more than once, identify which part of the result you can explain.",,1
+2027-01-25,"When an important number gets copied into another system, make the authoritative version easy to identify.",,1
+2027-01-26,"When people are relying on a verbal agreement, take responsibility for the part you can correct.",,1
+2027-01-27,"When several stakeholders request different changes, test whether the effort still serves a current need.",,1
+2027-01-28,"When a response requires information from several teams, ask what the person tried and what happened.",,1
+2027-01-29,"When an improvement changes how responsibilities are shared, invest time in helping someone else build the relevant skill.",,1
+2027-01-30,"When a familiar term has multiple meanings, identify the question that still needs an answer.",,1
+2027-01-31,"When a group is about to commit resources, leave room to revisit the decision when facts change.",,1
+2027-02-01,"When a small issue blocks a large share of the work, surface the obstacle while there is still time to respond.",,1
+2027-02-02,"When a shared decision affects people outside the room, confirm what each person needs from the others.",,1
+2027-02-03,"When a question exposes a gap in your knowledge, turn the observation into something the team can test.",,1
+2027-02-04,"When a deadline makes it tempting to skip a check, verify a realistic case before calling the work complete.",,1
+2027-02-05,"When an important exception requires approval, state what you can verify in straightforward terms.",,1
+2027-02-06,"When a project expands beyond its original purpose, decide explicitly what can wait.",,1
+2027-02-07,"When the team is reviewing an issue that has already been fixed, give a useful update before the person has to ask.",,1
+2027-02-08,"When a new assignment stretches a colleague's current skills, make room for the people doing the work to shape the plan.",,1
+2027-02-09,"When several people read the same instruction differently, give people enough context to make their own judgment.",,1
+2027-02-10,"When the cost of waiting is rising, name the trade-off in terms the people affected can understand.",,1
+2027-02-11,"When a project enters its final stretch, reserve time for the work that must happen before delivery.",,1
+2027-02-12,"When progress requires cooperation from another department, invite a perspective that has not been heard yet.",,1
+2027-02-13,"When a customer describes an unexpected use of your work, look for a way to share what you learned in the flow of work.",,1
+2027-02-14,"When a product change reaches people with different needs, focus the review on failures that would be costly to correct.",,1
+2027-02-15,"When there is pressure to give an optimistic update, give a realistic time for the next update.",,1
+2027-02-16,"When one improvement would make several others easier, tell affected people which work will move and why.",,1
+2027-02-17,"When a request falls outside the usual process, turn recurring confusion into a concrete improvement.",,1
+2027-02-18,"When people hesitate to make decisions within their roles, give people feedback while they still have time to use it.",,1
+2027-02-19,"When a project has changed since the kickoff, put the decision and next action in plain language.",,1
+2027-02-20,"When people disagree about what matters most, record the reasoning while it is still fresh.",,1
+2027-02-21,"When a teammate is waiting for your contribution, define the smallest result someone can verify.",,1
+2027-02-22,"When a teammate has to work around a constraint you hadn't considered, share enough of the reasoning for others to contribute meaningfully.",,1
+2027-02-23,"When a demonstration goes differently than expected, separate the lesson from the circumstances that produced it.",,1
+2027-02-24,"When a process handles mostly predictable cases, write the check where it will be used again.",,1
+2027-02-25,"When a mistake affects someone else's work, make the limits of your knowledge clear.",,1
+2027-02-26,"When everything on the list feels urgent, reserve uninterrupted time for the work that requires it.",,1
+2027-02-27,"When a change affects people who were not involved in designing it, close the loop with the person who raised the issue.",,1
+2027-02-28,"When a colleague is ready to take on more responsibility, connect the next decision to the outcome it is meant to serve.",,1
+2027-03-01,"When someone asks for help under time pressure, write the summary so it can stand on its own.",,1
+2027-03-02,"When new evidence challenges a settled view, compare the options against the same criteria.",,1
+2027-03-03,"When responsibility is spread across several roles, confirm who owns the next concrete step.",,1
+2027-03-04,"When an experienced colleague offers a shortcut, ask the people closest to the work what they are seeing.",,1
+2027-03-05,"When a colleague shows you a better technique, record the conditions that made the result possible.",,1
+2027-03-06,"When a deliverable is nearly ready to share, check whether someone else can reproduce the result.",,1
+2027-03-07,"When you need to revise an earlier commitment, acknowledge the practical impact on the people involved.",,1
+2027-03-08,"When a deadline approaches with several items unfinished, give the highest-value work a specific place on the calendar.",,1
+2027-03-09,"When a handoff leaves the customer waiting for news, give enough context for the person to make an informed choice.",,1
+2027-03-10,"When a team needs to move forward after a setback, show what strong performance looks like in concrete terms.",,1
+2027-03-11,"When a deadline sounds firm but has no date, state the intended outcome before discussing the method.",,1
+2027-03-12,"When two credible options point in different directions, ask what would make you change your mind.",,1
+2027-03-13,"When a schedule leaves little room for disruption, work backward from the next handoff.",,1
+2027-03-14,"When a conversation turns defensive, acknowledge the effort that made your part possible.",,1
+2027-03-15,"When a routine task takes longer than usual, ask for feedback on one choice you can still revise.",,1
+2027-03-16,"When a request arrives in an unusual format, review the work from the recipient's point of view.",,1
+2027-03-17,"When a promise starts to look difficult to keep, use the same standard of accuracy under pressure.",,1
+2027-03-18,"When a high-value task has no visible deadline, identify the outcome worth protecting first.",,1
+2027-03-19,"When a feature works differently than a user expects, make it clear how the person can tell the issue is resolved.",,1
+2027-03-20,"When a team is asked to do more with limited time, match responsibility with the authority to carry it out.",,1
+2027-03-21,"When a plan travels across departments, use a specific date where a relative deadline could confuse.",,1
+2027-03-22,"When a customer request exposes a trade-off, consider the likely consequences beyond the immediate result.",,1
+2027-03-23,"When work is moving but the finish line is unclear, use the next update to make a specific commitment.",,1
+2027-03-24,"When two teams approach the same problem differently, agree on how to keep each other informed.",,1
+2027-03-25,"When a new tool promises to save time, write down a specific question to investigate.",,1
+2027-03-26,"When a repeated task has become easy to do on autopilot, confirm that the standard covers the people who depend on it.",,1
+2027-03-27,"When a customer needs an answer you do not yet have, explain what changed and how you will follow through.",,1
+2027-03-28,"When capacity drops unexpectedly, separate what is easy to measure from what is worth doing.",,1
+2027-03-29,"When a customer can choose among several reasonable options, explain the next step as the recipient will experience it.",,1
+2027-03-30,"When the team reaches a milestone through quiet effort, address the concern directly and give people a fair chance to respond.",,1
+2027-03-31,"When a request leaves room for interpretation, ask the recipient to identify anything they would interpret differently.",,1
+2027-04-01,"When a past success shapes expectations, write down the assumption doing the most work.",,1
+2027-04-02,"When a deadline depends on several handoffs, test whether the recipient has everything needed to proceed.",,1
+2027-04-03,"When a new hire questions a familiar practice, name the shared outcome before debating approaches.",,1
+2027-04-04,"When a former assumption no longer holds, capture what you would do differently next time.",,1
+2027-04-05,"When the team wants to shorten a review cycle, make important assumptions visible alongside the result.",,1
+2027-04-06,"When an unpopular decision needs to be communicated, confirm the agreement in a form both sides can refer to.",,1
+2027-04-07,"When a new request competes with a prior commitment, compare the value of the next step with what it displaces.",,1
+2027-04-08,"When someone asks for help with a process they have never used, check whether the answer would make sense to a first-time reader.",,1
+2027-04-09,"When an important decision needs broader input, clarify which decisions others can make independently.",,1
+2027-04-10,"When a new colleague joins an ongoing project, make the important detail easy to find.",,1
+2027-04-11,"When the strongest argument comes from the most senior person, consider who will bear the cost if the decision goes wrong.",,1
+2027-04-12,"When an estimate starts to slip, make the remaining work visible before making another promise.",,1
+2027-04-13,"When a request crosses a reporting line, make it easy for someone to raise a concern privately.",,1
+2027-04-14,"When a first attempt falls short of expectations, make a small change and observe what follows.",,1
+2027-04-15,"When an exception exposes a weak point in a process, check the detail most likely to change the outcome.",,1
+2027-04-16,"When a colleague asks you to confirm a claim, tell the people affected while they still have choices.",,1
+2027-04-17,"When an easy task keeps displacing a valuable one, put a clear limit on the scope of the commitment.",,1
+2027-04-18,"When a customer describes a symptom rather than a cause, remove one unnecessary step from the person's path.",,1
+2027-04-19,"When results dip during a period of change, set expectations the team can act on immediately.",,1
+2027-04-20,"When a team relies on verbal instructions, spell out who needs to act and by when.",,1
+2027-04-21,"When a decision relies on a forecast, identify the evidence that would resolve the disagreement.",,1
+2027-04-22,"When the work is technically complete, choose a checkpoint that can reveal problems early.",,1
+2027-04-23,"When a handoff depends on work other people rarely see, give people time to review context before asking for a judgment.",,1
+2027-04-24,"When an experiment produces an ambiguous result, give the next attempt an explicit criterion for success.",,1
+2027-04-25,"When an error goes unnoticed until the last review, choose an example that exercises the least familiar part.",,1
+2027-04-26,"When credit for a contribution is easy to overlook, be specific about what you are committing to deliver.",,1
+2027-04-27,"When a recurring report no longer informs a decision, ask which delay would have the greatest practical cost.",,1
+2027-04-28,"When a technical explanation is accurate but hard to follow, start by confirming the outcome the person needs.",,1
+2027-04-29,"When people are accustomed to waiting for approval, recognize the specific contribution that helped the team progress.",,1
+2027-04-30,"When a decision will be handed to another team, use a specific date where a relative deadline could confuse.",,1
+2027-05-01,"When the stakes feel larger than the available evidence, consider the likely consequences beyond the immediate result.",,1
+2027-05-02,"When the next milestone is still weeks away, use the next update to make a specific commitment.",,1
+2027-05-03,"When a meeting is dominated by a few voices, agree on how to keep each other informed.",,1
+2027-05-04,"When two attempts produce different outcomes, write down a specific question to investigate.",,1
+2027-05-05,"When a result is correct but difficult to verify, confirm that the standard covers the people who depend on it.",,1
+2027-05-06,"When an unresolved risk could affect another team, explain what changed and how you will follow through.",,1
+2027-05-07,"When several meetings leave little time for focused work, separate what is easy to measure from what is worth doing.",,1
+2027-05-08,"When someone reports a problem after several failed attempts, explain the next step as the recipient will experience it.",,1
+2027-05-09,"When a team starts working under a new constraint, address the concern directly and give people a fair chance to respond.",,1
+2027-05-10,"When a short update carries an important decision, ask the recipient to identify anything they would interpret differently.",,1
+2027-05-11,"When a small choice could have lasting consequences, write down the assumption doing the most work.",,1
+2027-05-12,"When a large assignment feels difficult to start, test whether the recipient has everything needed to proceed.",,1
+2027-05-13,"When a quiet colleague has relevant experience, name the shared outcome before debating approaches.",,1
+2027-05-14,"When a process fails in a surprising way, capture what you would do differently next time.",,1
+2027-05-15,"When a fix seems to work on the first try, make important assumptions visible alongside the result.",,1
+2027-05-16,"When a busy day tests your follow-through, confirm the agreement in a form both sides can refer to.",,1
+2027-05-17,"When a familiar routine crowds out a strategic goal, compare the value of the next step with what it displaces.",,1
+2027-05-18,"When a customer asks for a result the team cannot promise yet, check whether the answer would make sense to a first-time reader.",,1
+2027-05-19,"When an experienced teammate leaves a project, clarify which decisions others can make independently.",,1
+2027-05-20,"When progress depends on a reply, make the important detail easy to find.",,1
+2027-05-21,"When a familiar answer seems unusually convenient, consider who will bear the cost if the decision goes wrong.",,1
+2027-05-22,"When a task has been carried forward several times, make the remaining work visible before making another promise.",,1
+2027-05-23,"When several roles are contributing to the same outcome, make it easy for someone to raise a concern privately.",,1
+2027-05-24,"When you return to a skill you haven't used in a while, make a small change and observe what follows.",,1
+2027-05-25,"When multiple versions of a document are in circulation, check the detail most likely to change the outcome.",,1
+2027-05-26,"When a report could be read as more certain than it is, tell the people affected while they still have choices.",,1
+2027-05-27,"When a team spends more time tracking work than doing it, put a clear limit on the scope of the commitment.",,1
+2027-05-28,"When instructions depend on terminology the reader may not know, remove one unnecessary step from the person's path.",,1
+2027-05-29,"When two well-intentioned colleagues reach different conclusions, set expectations the team can act on immediately.",,1
+2027-05-30,"When a meeting ends with broad agreement, spell out who needs to act and by when.",,1
+2027-05-31,"When the team has to act with limited information, identify the evidence that would resolve the disagreement.",,1
+2027-06-01,"When an urgent request arrives halfway through a planned task, choose a checkpoint that can reveal problems early.",,1
+2027-06-02,"When a teammate raises a concern late in a discussion, give people time to review context before asking for a judgment.",,1
+2027-06-03,"When a project ends successfully, give the next attempt an explicit criterion for success.",,1
+2027-06-04,"When a colleague takes over work you started, choose an example that exercises the least familiar part.",,1
+2027-06-05,"When a colleague asks for sensitive information, be specific about what you are committing to deliver.",,1
+2027-06-06,"When a commitment has outlived the need that justified it, ask which delay would have the greatest practical cost.",,1
+2027-06-07,"When a standard answer fails to resolve a recurring question, start by confirming the outcome the person needs.",,1
+2027-06-08,"When a difficult conversation has been delayed, recognize the specific contribution that helped the team progress.",,1
+2027-06-09,"When a discussion circles around the same point, give one concrete example of an acceptable result.",,1
+2027-06-10,"When the preferred option feels obvious, distinguish a reversible choice from a lasting commitment.",,1
+2027-06-11,"When progress is hard to see from outside the team, clarify what done means to the people depending on the result.",,1
+2027-06-12,"When responsibility changes midway through a project, listen for the constraint behind the other person's position.",,1
+2027-06-13,"When an early draft receives detailed feedback, identify which part of the result you can explain.",,1
+2027-06-14,"When a small detail can change the meaning of a report, make the authoritative version easy to identify.",,1
+2027-06-15,"When you discover an issue in work already delivered, take responsibility for the part you can correct.",,1
+2027-06-16,"When a process consumes time without a clear benefit, test whether the effort still serves a current need.",,1
+2027-06-17,"When feedback arrives through a channel the team rarely checks, ask what the person tried and what happened.",,1
+2027-06-18,"When the group depends on one person's expertise, invest time in helping someone else build the relevant skill.",,1
+2027-06-19,"When an email thread becomes hard to follow, identify the question that still needs an answer.",,1
+2027-06-20,"When good news arrives without supporting details, leave room to revisit the decision when facts change.",,1
+2027-06-21,"When the team has more commitments than capacity, surface the obstacle while there is still time to respond.",,1
+2027-06-22,"When the group needs to share credit for a result, confirm what each person needs from the others.",,1
+2027-06-23,"When a team sees the same problem more than once, turn the observation into something the team can test.",,1
+2027-06-24,"When an important number gets copied into another system, verify a realistic case before calling the work complete.",,1
+2027-06-25,"When people are relying on a verbal agreement, state what you can verify in straightforward terms.",,1
+2027-06-26,"When several stakeholders request different changes, decide explicitly what can wait.",,1
+2027-06-27,"When a response requires information from several teams, give a useful update before the person has to ask.",,1
+2027-06-28,"When an improvement changes how responsibilities are shared, make room for the people doing the work to shape the plan.",,1
+2027-06-29,"When a familiar term has multiple meanings, give people enough context to make their own judgment.",,1
+2027-06-30,"When a group is about to commit resources, name the trade-off in terms the people affected can understand.",,1
+2027-07-01,"When a small issue blocks a large share of the work, reserve time for the work that must happen before delivery.",,1
+2027-07-02,"When a shared decision affects people outside the room, invite a perspective that has not been heard yet.",,1
+2027-07-03,"When a question exposes a gap in your knowledge, look for a way to share what you learned in the flow of work.",,1
+2027-07-04,"When a deadline makes it tempting to skip a check, focus the review on failures that would be costly to correct.",,1
+2027-07-05,"When an important exception requires approval, give a realistic time for the next update.",,1
+2027-07-06,"When a project expands beyond its original purpose, tell affected people which work will move and why.",,1
+2027-07-07,"When the team is reviewing an issue that has already been fixed, turn recurring confusion into a concrete improvement.",,1
+2027-07-08,"When a new assignment stretches a colleague's current skills, give people feedback while they still have time to use it.",,1
+2027-07-09,"When several people read the same instruction differently, put the decision and next action in plain language.",,1
+2027-07-10,"When the cost of waiting is rising, record the reasoning while it is still fresh.",,1
+2027-07-11,"When a project enters its final stretch, define the smallest result someone can verify.",,1
+2027-07-12,"When progress requires cooperation from another department, share enough of the reasoning for others to contribute meaningfully.",,1
+2027-07-13,"When a customer describes an unexpected use of your work, separate the lesson from the circumstances that produced it.",,1
+2027-07-14,"When a product change reaches people with different needs, write the check where it will be used again.",,1
+2027-07-15,"When there is pressure to give an optimistic update, make the limits of your knowledge clear.",,1
+2027-07-16,"When one improvement would make several others easier, reserve uninterrupted time for the work that requires it.",,1
+2027-07-17,"When a request falls outside the usual process, close the loop with the person who raised the issue.",,1
+2027-07-18,"When people hesitate to make decisions within their roles, connect the next decision to the outcome it is meant to serve.",,1
+2027-07-19,"When a project has changed since the kickoff, write the summary so it can stand on its own.",,1
+2027-07-20,"When people disagree about what matters most, compare the options against the same criteria.",,1
+2027-07-21,"When a teammate is waiting for your contribution, confirm who owns the next concrete step.",,1
+2027-07-22,"When a teammate has to work around a constraint you hadn't considered, ask the people closest to the work what they are seeing.",,1
+2027-07-23,"When a demonstration goes differently than expected, record the conditions that made the result possible.",,1
+2027-07-24,"When a process handles mostly predictable cases, check whether someone else can reproduce the result.",,1
+2027-07-25,"When a mistake affects someone else's work, acknowledge the practical impact on the people involved.",,1
+2027-07-26,"When everything on the list feels urgent, give the highest-value work a specific place on the calendar.",,1
+2027-07-27,"When a change affects people who were not involved in designing it, give enough context for the person to make an informed choice.",,1
+2027-07-28,"When a colleague is ready to take on more responsibility, show what strong performance looks like in concrete terms.",,1
+2027-07-29,"When someone asks for help under time pressure, state the intended outcome before discussing the method.",,1
+2027-07-30,"When new evidence challenges a settled view, ask what would make you change your mind.",,1
+2027-07-31,"When responsibility is spread across several roles, work backward from the next handoff.",,1
+2027-08-01,"When an experienced colleague offers a shortcut, acknowledge the effort that made your part possible.",,1
+2027-08-02,"When a colleague shows you a better technique, ask for feedback on one choice you can still revise.",,1
+2027-08-03,"When a deliverable is nearly ready to share, review the work from the recipient's point of view.",,1
+2027-08-04,"When you need to revise an earlier commitment, use the same standard of accuracy under pressure.",,1
+2027-08-05,"When a deadline approaches with several items unfinished, identify the outcome worth protecting first.",,1
+2027-08-06,"When a handoff leaves the customer waiting for news, make it clear how the person can tell the issue is resolved.",,1
+2027-08-07,"When a team needs to move forward after a setback, match responsibility with the authority to carry it out.",,1
+2027-08-08,"When a deadline sounds firm but has no date, use a specific date where a relative deadline could confuse.",,1
+2027-08-09,"When two credible options point in different directions, consider the likely consequences beyond the immediate result.",,1
+2027-08-10,"When a schedule leaves little room for disruption, use the next update to make a specific commitment.",,1
+2027-08-11,"When a conversation turns defensive, agree on how to keep each other informed.",,1
+2027-08-12,"When a routine task takes longer than usual, write down a specific question to investigate.",,1
+2027-08-13,"When a request arrives in an unusual format, confirm that the standard covers the people who depend on it.",,1
+2027-08-14,"When a promise starts to look difficult to keep, explain what changed and how you will follow through.",,1
+2027-08-15,"When a high-value task has no visible deadline, separate what is easy to measure from what is worth doing.",,1
+2027-08-16,"When a feature works differently than a user expects, explain the next step as the recipient will experience it.",,1
+2027-08-17,"When a team is asked to do more with limited time, address the concern directly and give people a fair chance to respond.",,1
+2027-08-18,"When a plan travels across departments, ask the recipient to identify anything they would interpret differently.",,1
+2027-08-19,"When a customer request exposes a trade-off, write down the assumption doing the most work.",,1
+2027-08-20,"When work is moving but the finish line is unclear, test whether the recipient has everything needed to proceed.",,1
+2027-08-21,"When two teams approach the same problem differently, name the shared outcome before debating approaches.",,1
+2027-08-22,"When a new tool promises to save time, capture what you would do differently next time.",,1
+2027-08-23,"When a repeated task has become easy to do on autopilot, make important assumptions visible alongside the result.",,1
+2027-08-24,"When a customer needs an answer you do not yet have, confirm the agreement in a form both sides can refer to.",,1
+2027-08-25,"When capacity drops unexpectedly, compare the value of the next step with what it displaces.",,1
+2027-08-26,"When a customer can choose among several reasonable options, check whether the answer would make sense to a first-time reader.",,1
+2027-08-27,"When the team reaches a milestone through quiet effort, clarify which decisions others can make independently.",,1
+2027-08-28,"When a request leaves room for interpretation, make the important detail easy to find.",,1
+2027-08-29,"When a past success shapes expectations, consider who will bear the cost if the decision goes wrong.",,1
+2027-08-30,"When a deadline depends on several handoffs, make the remaining work visible before making another promise.",,1
+2027-08-31,"When a new hire questions a familiar practice, make it easy for someone to raise a concern privately.",,1
+2027-09-01,"When a former assumption no longer holds, make a small change and observe what follows.",,1
+2027-09-02,"When the team wants to shorten a review cycle, check the detail most likely to change the outcome.",,1
+2027-09-03,"When an unpopular decision needs to be communicated, tell the people affected while they still have choices.",,1
+2027-09-04,"When a new request competes with a prior commitment, put a clear limit on the scope of the commitment.",,1
+2027-09-05,"When someone asks for help with a process they have never used, remove one unnecessary step from the person's path.",,1
+2027-09-06,"When an important decision needs broader input, set expectations the team can act on immediately.",,1
+2027-09-07,"When a new colleague joins an ongoing project, spell out who needs to act and by when.",,1
+2027-09-08,"When the strongest argument comes from the most senior person, identify the evidence that would resolve the disagreement.",,1
+2027-09-09,"When an estimate starts to slip, choose a checkpoint that can reveal problems early.",,1
+2027-09-10,"When a request crosses a reporting line, give people time to review context before asking for a judgment.",,1
+2027-09-11,"When a first attempt falls short of expectations, give the next attempt an explicit criterion for success.",,1
+2027-09-12,"When an exception exposes a weak point in a process, choose an example that exercises the least familiar part.",,1
+2027-09-13,"When a colleague asks you to confirm a claim, be specific about what you are committing to deliver.",,1
+2027-09-14,"When an easy task keeps displacing a valuable one, ask which delay would have the greatest practical cost.",,1
+2027-09-15,"When a customer describes a symptom rather than a cause, start by confirming the outcome the person needs.",,1
+2027-09-16,"When results dip during a period of change, recognize the specific contribution that helped the team progress.",,1
+2027-09-17,"When a team relies on verbal instructions, give one concrete example of an acceptable result.",,1
+2027-09-18,"When a decision relies on a forecast, distinguish a reversible choice from a lasting commitment.",,1
+2027-09-19,"When the work is technically complete, clarify what done means to the people depending on the result.",,1
+2027-09-20,"When a handoff depends on work other people rarely see, listen for the constraint behind the other person's position.",,1
+2027-09-21,"When an experiment produces an ambiguous result, identify which part of the result you can explain.",,1
+2027-09-22,"When an error goes unnoticed until the last review, make the authoritative version easy to identify.",,1
+2027-09-23,"When credit for a contribution is easy to overlook, take responsibility for the part you can correct.",,1
+2027-09-24,"When a recurring report no longer informs a decision, test whether the effort still serves a current need.",,1
+2027-09-25,"When a technical explanation is accurate but hard to follow, ask what the person tried and what happened.",,1
+2027-09-26,"When people are accustomed to waiting for approval, invest time in helping someone else build the relevant skill.",,1
+2027-09-27,"When a decision will be handed to another team, ask the recipient to identify anything they would interpret differently.",,1
+2027-09-28,"When the stakes feel larger than the available evidence, write down the assumption doing the most work.",,1
+2027-09-29,"When the next milestone is still weeks away, test whether the recipient has everything needed to proceed.",,1
+2027-09-30,"When a meeting is dominated by a few voices, name the shared outcome before debating approaches.",,1
+2027-10-01,"When two attempts produce different outcomes, capture what you would do differently next time.",,1
+2027-10-02,"When a result is correct but difficult to verify, make important assumptions visible alongside the result.",,1
+2027-10-03,"When an unresolved risk could affect another team, confirm the agreement in a form both sides can refer to.",,1
+2027-10-04,"When several meetings leave little time for focused work, compare the value of the next step with what it displaces.",,1
+2027-10-05,"When someone reports a problem after several failed attempts, check whether the answer would make sense to a first-time reader.",,1
+2027-10-06,"When a team starts working under a new constraint, clarify which decisions others can make independently.",,1
+2027-10-07,"When a short update carries an important decision, make the important detail easy to find.",,1
+2027-10-08,"When a small choice could have lasting consequences, consider who will bear the cost if the decision goes wrong.",,1
+2027-10-09,"When a large assignment feels difficult to start, make the remaining work visible before making another promise.",,1
+2027-10-10,"When a quiet colleague has relevant experience, make it easy for someone to raise a concern privately.",,1
+2027-10-11,"When a process fails in a surprising way, make a small change and observe what follows.",,1
+2027-10-12,"When a fix seems to work on the first try, check the detail most likely to change the outcome.",,1
+2027-10-13,"When a busy day tests your follow-through, tell the people affected while they still have choices.",,1
+2027-10-14,"When a familiar routine crowds out a strategic goal, put a clear limit on the scope of the commitment.",,1
+2027-10-15,"When a customer asks for a result the team cannot promise yet, remove one unnecessary step from the person's path.",,1
+2027-10-16,"When an experienced teammate leaves a project, set expectations the team can act on immediately.",,1
+2027-10-17,"When progress depends on a reply, spell out who needs to act and by when.",,1
+2027-10-18,"When a familiar answer seems unusually convenient, identify the evidence that would resolve the disagreement.",,1
+2027-10-19,"When a task has been carried forward several times, choose a checkpoint that can reveal problems early.",,1
+2027-10-20,"When several roles are contributing to the same outcome, give people time to review context before asking for a judgment.",,1
+2027-10-21,"When you return to a skill you haven't used in a while, give the next attempt an explicit criterion for success.",,1
+2027-10-22,"When multiple versions of a document are in circulation, choose an example that exercises the least familiar part.",,1
+2027-10-23,"When a report could be read as more certain than it is, be specific about what you are committing to deliver.",,1
+2027-10-24,"When a team spends more time tracking work than doing it, ask which delay would have the greatest practical cost.",,1
+2027-10-25,"When instructions depend on terminology the reader may not know, start by confirming the outcome the person needs.",,1
+2027-10-26,"When two well-intentioned colleagues reach different conclusions, recognize the specific contribution that helped the team progress.",,1
+2027-10-27,"When a meeting ends with broad agreement, give one concrete example of an acceptable result.",,1
+2027-10-28,"When the team has to act with limited information, distinguish a reversible choice from a lasting commitment.",,1
+2027-10-29,"When an urgent request arrives halfway through a planned task, clarify what done means to the people depending on the result.",,1
+2027-10-30,"When a teammate raises a concern late in a discussion, listen for the constraint behind the other person's position.",,1
+2027-10-31,"When a project ends successfully, identify which part of the result you can explain.",,1
+2027-11-01,"When a colleague takes over work you started, make the authoritative version easy to identify.",,1
+2027-11-02,"When a colleague asks for sensitive information, take responsibility for the part you can correct.",,1
+2027-11-03,"When a commitment has outlived the need that justified it, test whether the effort still serves a current need.",,1
+2027-11-04,"When a standard answer fails to resolve a recurring question, ask what the person tried and what happened.",,1
+2027-11-05,"When a difficult conversation has been delayed, invest time in helping someone else build the relevant skill.",,1
+2027-11-06,"When a discussion circles around the same point, identify the question that still needs an answer.",,1
+2027-11-07,"When the preferred option feels obvious, leave room to revisit the decision when facts change.",,1
+2027-11-08,"When progress is hard to see from outside the team, surface the obstacle while there is still time to respond.",,1
+2027-11-09,"When responsibility changes midway through a project, confirm what each person needs from the others.",,1
+2027-11-10,"When an early draft receives detailed feedback, turn the observation into something the team can test.",,1
+2027-11-11,"When a small detail can change the meaning of a report, verify a realistic case before calling the work complete.",,1
+2027-11-12,"When you discover an issue in work already delivered, state what you can verify in straightforward terms.",,1
+2027-11-13,"When a process consumes time without a clear benefit, decide explicitly what can wait.",,1
+2027-11-14,"When feedback arrives through a channel the team rarely checks, give a useful update before the person has to ask.",,1
+2027-11-15,"When the group depends on one person's expertise, make room for the people doing the work to shape the plan.",,1
+2027-11-16,"When an email thread becomes hard to follow, give people enough context to make their own judgment.",,1
+2027-11-17,"When good news arrives without supporting details, name the trade-off in terms the people affected can understand.",,1
+2027-11-18,"When the team has more commitments than capacity, reserve time for the work that must happen before delivery.",,1
+2027-11-19,"When the group needs to share credit for a result, invite a perspective that has not been heard yet.",,1
+2027-11-20,"When a team sees the same problem more than once, look for a way to share what you learned in the flow of work.",,1
+2027-11-21,"When an important number gets copied into another system, focus the review on failures that would be costly to correct.",,1
+2027-11-22,"When people are relying on a verbal agreement, give a realistic time for the next update.",,1
+2027-11-23,"When several stakeholders request different changes, tell affected people which work will move and why.",,1
+2027-11-24,"When a response requires information from several teams, turn recurring confusion into a concrete improvement.",,1
+2027-11-25,"When an improvement changes how responsibilities are shared, give people feedback while they still have time to use it.",,1
+2027-11-26,"When a familiar term has multiple meanings, put the decision and next action in plain language.",,1
+2027-11-27,"When a group is about to commit resources, record the reasoning while it is still fresh.",,1
+2027-11-28,"When a small issue blocks a large share of the work, define the smallest result someone can verify.",,1
+2027-11-29,"When a shared decision affects people outside the room, share enough of the reasoning for others to contribute meaningfully.",,1
+2027-11-30,"When a question exposes a gap in your knowledge, separate the lesson from the circumstances that produced it.",,1
+2027-12-01,"When a deadline makes it tempting to skip a check, write the check where it will be used again.",,1
+2027-12-02,"When an important exception requires approval, make the limits of your knowledge clear.",,1
+2027-12-03,"When a project expands beyond its original purpose, reserve uninterrupted time for the work that requires it.",,1
+2027-12-04,"When the team is reviewing an issue that has already been fixed, close the loop with the person who raised the issue.",,1
+2027-12-05,"When a new assignment stretches a colleague's current skills, connect the next decision to the outcome it is meant to serve.",,1
+2027-12-06,"When several people read the same instruction differently, write the summary so it can stand on its own.",,1
+2027-12-07,"When the cost of waiting is rising, compare the options against the same criteria.",,1
+2027-12-08,"When a project enters its final stretch, confirm who owns the next concrete step.",,1
+2027-12-09,"When progress requires cooperation from another department, ask the people closest to the work what they are seeing.",,1
+2027-12-10,"When a customer describes an unexpected use of your work, record the conditions that made the result possible.",,1
+2027-12-11,"When a product change reaches people with different needs, check whether someone else can reproduce the result.",,1
+2027-12-12,"When there is pressure to give an optimistic update, acknowledge the practical impact on the people involved.",,1
+2027-12-13,"When one improvement would make several others easier, give the highest-value work a specific place on the calendar.",,1
+2027-12-14,"When a request falls outside the usual process, give enough context for the person to make an informed choice.",,1
+2027-12-15,"When people hesitate to make decisions within their roles, show what strong performance looks like in concrete terms.",,1
+2027-12-16,"When a project has changed since the kickoff, state the intended outcome before discussing the method.",,1
+2027-12-17,"When people disagree about what matters most, ask what would make you change your mind.",,1
+2027-12-18,"When a teammate is waiting for your contribution, work backward from the next handoff.",,1
+2027-12-19,"When a teammate has to work around a constraint you hadn't considered, acknowledge the effort that made your part possible.",,1
+2027-12-20,"When a demonstration goes differently than expected, ask for feedback on one choice you can still revise.",,1
+2027-12-21,"When a process handles mostly predictable cases, review the work from the recipient's point of view.",,1
+2027-12-22,"When a mistake affects someone else's work, use the same standard of accuracy under pressure.",,1
+2027-12-23,"When everything on the list feels urgent, identify the outcome worth protecting first.",,1
+2027-12-24,"When a change affects people who were not involved in designing it, make it clear how the person can tell the issue is resolved.",,1
+2027-12-25,"When a colleague is ready to take on more responsibility, match responsibility with the authority to carry it out.",,1
+2027-12-26,"When someone asks for help under time pressure, use a specific date where a relative deadline could confuse.",,1
+2027-12-27,"When new evidence challenges a settled view, consider the likely consequences beyond the immediate result.",,1
+2027-12-28,"When responsibility is spread across several roles, use the next update to make a specific commitment.",,1
+2027-12-29,"When an experienced colleague offers a shortcut, agree on how to keep each other informed.",,1
+2027-12-30,"When a colleague shows you a better technique, write down a specific question to investigate.",,1
+2027-12-31,"When a deliverable is nearly ready to share, confirm that the standard covers the people who depend on it.",,1

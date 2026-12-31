@@ -20,3 +20,5 @@ fixtures = [
     {"dt": "Client Script", "filters": [["module", "like", "Apex%"]]},
 	{"dt": "Server Script", "filters": [["module", "like", "Apex%"]]},
 ]
+
+after_install = "apex_totd.seed_2027.execute"
